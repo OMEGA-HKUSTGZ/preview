@@ -9,6 +9,17 @@
     "derivedVideo": "/videos/unit-overview.mp4",
     "usage": "Poster at 33 seconds; silent overview clip excerpted from 22 to 34 seconds of the hosted author introduction. Empty outer margins cropped (1056×594 from 1280×720); labels preserved. Shows input configurations, optional modalities, memory scaling and metric-scale perception; rights remain with the authors."
   },
+  "projects/unit-teaser.webp": {
+    "subject": "UniT metric-scale reconstruction panel, project teaser",
+    "source": "https://omega-hkustgz.github.io/projects/unit/assets/media/intro.mp4",
+    "originalSource": "https://sc2i-hkustgz.github.io/UniT/assets/videos/intro.mp4",
+    "paper": "https://arxiv.org/abs/2605.21131",
+    "credit": "The UniT authors",
+    "retrieved": "2026-12-08",
+    "derivedFrom": "research/unit-overview.jpg",
+    "derivedVideo": "/videos/unit-teaser.mp4",
+    "usage": "16:10 crop (320×200 at x 14, y 190) of the reconstruction panel of the overview frame, with its 0.80 m scale label kept; poster of the UniT plate clip, which is the same crop of the overview clip (seconds 22–34 of the author introduction). The complete frame stays one select away from the catalogue row; rights remain with the authors."
+  },
   "projects/lightvln-cover.webp": {
     "subject": "LightVLN author-provided project cover",
     "source": "Author-provided cover submitted by Yiming Zhao on 2026-11-03",
@@ -117,7 +128,8 @@
   },
   "hardware/agilex-ranger-traffic-cutout.webp": {
     "subject": "Ranger (AgileX Robotics), platform photograph on /hardware/",
-    "source": "https://global.agilex.ai/products/ranger",
+    "source": "OMEGA Lab photograph of the lab platform",
+    "productPage": "https://global.agilex.ai/products/ranger",
     "terms": "lab photograph",
     "credit": "OMEGA Lab",
     "retrieved": "2026-10-27"
@@ -137,7 +149,7 @@
     "retrieved": "2026-10-27"
   },
   "hardware/diff-nonconvex-alpha-cutout.webp": {
-    "subject": "Nonconvex α (DiffRobot), platform photograph on /hardware/",
+    "subject": "Non-Convex-α Pro (DiffRobot), platform photograph on /hardware/",
     "source": "https://en.diffrobot.com/space.html",
     "terms": "manufacturer press image",
     "credit": "DiffRobot",
@@ -201,14 +213,16 @@
   },
   "hardware/nvidia-rtx-4090-cutout.webp": {
     "subject": "RTX 4090 (NVIDIA), platform photograph on /hardware/",
-    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/",
+    "source": "https://www.pny.com/pny-geforce-rtx-4090-24gb-verto-triple-fan-led",
+    "productPage": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/",
     "terms": "manufacturer press image",
     "credit": "PNY",
     "retrieved": "2026-10-27"
   },
   "hardware/openarm-cutout.webp": {
     "subject": "OpenArm (Enactic · Open source), platform photograph on /hardware/",
-    "source": "https://openarm.dev/",
+    "source": "OMEGA Lab photograph of the lab platform",
+    "productPage": "https://openarm.dev/",
     "terms": "lab photograph",
     "credit": "OMEGA Lab",
     "retrieved": "2026-10-27"
@@ -270,7 +284,8 @@
   },
   "hardware/so-arm101-cutout.webp": {
     "subject": "SO-ARM101 (SO-ARM · Open source), platform photograph on /hardware/",
-    "source": "https://huggingface.co/docs/lerobot/so101",
+    "source": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/lerobot/SO101_Follower.webp",
+    "page": "https://huggingface.co/docs/lerobot/so101",
     "terms": "manufacturer press image",
     "credit": "Hugging Face LeRobot documentation",
     "retrieved": "2026-10-27"
