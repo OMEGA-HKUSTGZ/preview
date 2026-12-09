@@ -313,5 +313,181 @@
     "terms": "manufacturer press image",
     "credit": "ZHT Aero",
     "retrieved": "2026-10-27"
+  },
+  "research/commit-while-futures-agree-teaser.webp": {
+    "subject": "Commit While Futures Agree, Figure 1",
+    "source": "https://arxiv.org/e-print/2610.07949v1 (figures/teaser.pdf)",
+    "paper": "https://arxiv.org/abs/2610.07949",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/lira-teaser.webp": {
+    "subject": "LIRA, Figure 1",
+    "source": "https://arxiv.org/e-print/2608.07596v3 (fig/teaser.pdf)",
+    "paper": "https://arxiv.org/abs/2608.07596",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/feature-vocoder-attack-method.webp": {
+    "subject": "Feature-Vocoder Attacks on ASR, Figure 2",
+    "source": "https://arxiv.org/e-print/2606.05678v1 (figs/ASR_adv_method.pdf)",
+    "paper": "https://arxiv.org/abs/2606.05678",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/singing-deepfake-attacks-method.webp": {
+    "subject": "Attacks on Singing Deepfake Detection, Figure 2",
+    "source": "https://arxiv.org/e-print/2605.30366v1 (fig/Method_overview.pdf)",
+    "paper": "https://arxiv.org/abs/2605.30366",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/green-sagsin-system.webp": {
+    "subject": "Green Space-Air-Ground-Sea Networks, Figure 1",
+    "source": "https://arxiv.org/e-print/2605.01414v1 (Figures/system_v2.pdf)",
+    "paper": "https://arxiv.org/abs/2605.01414",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/battery-efficient-uav-routing-illustration.webp": {
+    "subject": "Battery-Efficient UAV Delivery Routing, Figure 1",
+    "source": "https://arxiv.org/e-print/2604.13441v1 (Figures/Illustration.pdf)",
+    "paper": "https://arxiv.org/abs/2604.13441",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/defectbench-overview.webp": {
+    "subject": "DefectBench, Figure 1",
+    "source": "https://arxiv.org/e-print/2603.20148v1 (figure/fig1-v3.jpg)",
+    "paper": "https://arxiv.org/abs/2603.20148",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/coin3d-overview.webp": {
+    "subject": "CoIn3D, Figure 1",
+    "source": "https://arxiv.org/e-print/2603.05042v2 (figures/top-figure-v3.pdf)",
+    "paper": "https://arxiv.org/abs/2603.05042",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/object-scene-camera-framework.webp": {
+    "subject": "Object-Scene-Camera Recomposition, Figure 2",
+    "source": "https://arxiv.org/e-print/2602.20627v1 (assets/figures/framework_v8.pdf)",
+    "paper": "https://arxiv.org/abs/2602.20627",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/multi-tier-uav-edge-system.webp": {
+    "subject": "Multi-Tier UAV Edge Computing, Figure 1",
+    "source": "https://arxiv.org/e-print/2602.04258v1 (Figures/system_model_v5.pdf)",
+    "paper": "https://arxiv.org/abs/2602.04258",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/intention-lane-change-framework.webp": {
+    "subject": "Intention-Driven Lane Change, Figure 1",
+    "source": "https://arxiv.org/e-print/2509.22550v4 (framework.png)",
+    "paper": "https://arxiv.org/abs/2509.22550",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/lane-detection-backdoors-overview.webp": {
+    "subject": "DBALD, Figure 1",
+    "source": "https://arxiv.org/e-print/2508.15778v2 (CVPR26/sec/images/mud_intro.pdf)",
+    "paper": "https://arxiv.org/abs/2508.15778",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/v2x-task-offloading-network.webp": {
+    "subject": "V2X Sequential Task Offloading, Figure 1",
+    "source": "https://arxiv.org/e-print/2503.20256v3 (Figures/network_model_v2.pdf)",
+    "paper": "https://arxiv.org/abs/2503.20256",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/urban-vehicle-sensing-framework.webp": {
+    "subject": "Vehicle-Based Urban Sensing, Figure 1",
+    "source": "https://arxiv.org/e-print/2512.07124v1 (figure/framework_itsc.pdf)",
+    "paper": "https://arxiv.org/abs/2512.07124",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/react-drive-pipeline.webp": {
+    "subject": "REACT-Drive, Figure 2",
+    "source": "https://arxiv.org/e-print/2510.02803v1 (pic/pipeline.pdf)",
+    "paper": "https://arxiv.org/abs/2510.02803",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/skyvln-task.webp": {
+    "subject": "SkyVLN, Figure 1",
+    "source": "https://arxiv.org/e-print/2507.06564v1 (Figures/VLNmeetPR.pdf)",
+    "paper": "https://arxiv.org/abs/2507.06564",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/cross-cultural-av-framework.webp": {
+    "subject": "Cross-Cultural AV Deployment, Figure 1",
+    "source": "https://arxiv.org/e-print/2504.11506v2 (framework.png)",
+    "paper": "https://arxiv.org/abs/2504.11506",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/scale-propagation-network-examples.webp": {
+    "subject": "Scale Propagation Network, Figure 1",
+    "source": "https://arxiv.org/e-print/2410.18408v1 (images/examples.png)",
+    "paper": "https://arxiv.org/abs/2410.18408",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/editfollower-overview.webp": {
+    "subject": "EditFollower, Figure 1",
+    "source": "https://arxiv.org/e-print/2407.02516v1 (figures/EditFollower_overview.pdf)",
+    "paper": "https://arxiv.org/abs/2407.02516",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/continual-car-following-training-flow.webp": {
+    "subject": "Continual-Learning Car Following, Figure 4",
+    "source": "https://arxiv.org/e-print/2407.14247v1 (training_flow.png)",
+    "paper": "https://arxiv.org/abs/2407.14247",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/genfollower-overview.webp": {
+    "subject": "GenFollower, Figure 1",
+    "source": "https://arxiv.org/e-print/2407.05611v1 (Fig/overall.pdf)",
+    "paper": "https://arxiv.org/abs/2407.05611",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "research/mobile-air-quality-study-area.webp": {
+    "subject": "Mobile Air-Quality Mapping, Figure 1",
+    "source": "https://arxiv.org/pdf/2412.17831v3 (image embedded on page 5)",
+    "paper": "https://arxiv.org/abs/2412.17831",
+    "credit": "The respective paper authors",
+    "retrieved": "2026-12-09",
+    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
   }
 }
