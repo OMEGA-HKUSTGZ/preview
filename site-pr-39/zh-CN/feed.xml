@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/</id>
+  <title>OMEGA 课题组 — 动态与报道</title>
+  <subtitle>OMEGA 课题组的研究进展、最新动态与媒体报道。</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/feed.xml"/>
+  <link rel="alternate" type="text/html" hreflang="zh-CN" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/"/>
+  <updated>2026-11-18T00:00:00+08:00</updated>
+  <author><name>OMEGA 课题组</name></author>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-unit-code-release</id>
+    <title>UniT 代码与模型权重发布</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-unit-code-release"/>
+    <published>2026-11-18T00:00:00+08:00</published>
+    <updated>2026-11-18T00:00:00+08:00</updated>
+    <category term="project" label="研究项目"/>
+    <summary>论文为 UniT: Unified Geometry Learning with Group Causal Transformer，作者包括 Haotian Wang、Yusong Huang、Zhaonian Kuang、Hongliang Lu、Xinhu Zheng、Meng Yang 和 Gang Hua。</summary>
+  </entry>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-commit-while-futures-agree-preprint</id>
+    <title>Commit While Futures Agree：面向机器人操作的自适应动作分块</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-commit-while-futures-agree-preprint"/>
+    <published>2026-10-06T00:00:00+08:00</published>
+    <updated>2026-10-06T00:00:00+08:00</updated>
+    <category term="project" label="研究项目"/>
+    <summary>论文为 Commit While Futures Agree: Consequence-Aware Adaptive Action Chunking for Robot Manipulation，作者包括 Yuyan Li、Yujia Wang、Yusong Huang、Junjie Yang、Yanggang Sheng、Ziyi Shi、Wenpeng Xu、Xiaoyang Zhou、Haoang Li、Hongliang Lu 和 Xinhu Zheng。</summary>
+  </entry>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-lightvln-preprint</id>
+    <title>LightVLN：高效空中视觉语言导航</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-lightvln-preprint"/>
+    <published>2026-10-04T00:00:00+08:00</published>
+    <updated>2026-10-04T00:00:00+08:00</updated>
+    <category term="project" label="研究项目"/>
+    <summary>论文为 LightVLN: Efficient Aerial Vision-and-Language Navigation with Compact Memory and History-Guided Local Aggregation，作者包括 Yiming Zhao、Tianshun Li、Jingle He、Ruonan Chai 和 Xinhu Zheng。</summary>
+  </entry>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-neurips-2026-foresightflow</id>
+    <title>ForesightFlow 论文被 NeurIPS 2026 接收为海报论文</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-neurips-2026-foresightflow"/>
+    <published>2026-09-25T00:00:00+08:00</published>
+    <updated>2026-09-25T00:00:00+08:00</updated>
+    <category term="publication" label="学术成果"/>
+    <summary>论文为 ForesightFlow: Self-Guided Flow Matching for Improving Vision-Language-Action Models，作者包括 Yunpeng Mei、Jiakai He、Hongjie Cao、Chenyu Wang、Xiaowen Zhu、Yihan Zhou、Jiamin Wang、Chenbo Xin、Peng Cheng、Yuxuan Yang、Yijie Wang、Xinhu Zheng、Gao Huang、Jie Chen 和 Gang Wang。</summary>
+  </entry>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-ndss-2027-escaping-the-linearity-trap</id>
+    <title>Escaping the Linearity Trap 论文被 NDSS 2027 接收</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-ndss-2027-escaping-the-linearity-trap"/>
+    <published>2026-09-17T00:00:00+08:00</published>
+    <updated>2026-09-17T00:00:00+08:00</updated>
+    <category term="publication" label="学术成果"/>
+    <summary>论文为 Escaping the Linearity Trap: Manifold Detours for Black-Box Adversarial Attacks on Singing Audio Deepfake Detection，作者包括 Yifan Liao、Yule Liu、Zhen Sun、Zongmin Zhang、Yupeng He、Jiaheng Wei、Xinhu Zheng 和 Xinlei He。</summary>
+  </entry>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-rcar-best-student-paper-2026</id>
+    <title>抗风无人机路径规划研究获IEEE RCAR 2026最佳学生论文奖</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-rcar-best-student-paper-2026"/>
+    <published>2026-08-19T00:00:00+08:00</published>
+    <updated>2026-08-19T00:00:00+08:00</updated>
+    <category term="award" label="荣誉奖项"/>
+    <summary>获奖论文为 Energy-Aware Wind-Resilient Routing for Truck-Assisted Multi-UAV Delivery under Wind Uncertainty，作者包括 Tianshun Li、Yanggang Sheng、Hongliang Lu、Zhongzhen Wang、Haoang Li 和 Xinhu Zheng。</summary>
+  </entry>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-shenzhi-cup-2026</id>
+    <title>港科广–安努联队获申智杯具身智能与机器人赛道总分第二名</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-shenzhi-cup-2026"/>
+    <published>2026-07-18T00:00:00+08:00</published>
+    <updated>2026-07-18T00:00:00+08:00</updated>
+    <category term="award" label="荣誉奖项"/>
+    <summary>郑心湖带领的港科大（广州）团队与安努智能联合参赛，同时获得首届“申智杯”人工智能创新大赛物料搬运任务第一名。</summary>
+  </entry>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-comsoc-best-survey-paper-2026</id>
+    <title>机器联觉综述获2026年IEEE通信学会最佳综述论文奖</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-comsoc-best-survey-paper-2026"/>
+    <published>2026-07-13T00:00:00+08:00</published>
+    <updated>2026-07-13T00:00:00+08:00</updated>
+    <category term="award" label="荣誉奖项"/>
+    <summary>郑心湖参与的论文 Intelligent Multi-Modal Sensing-Communication Integration: Synesthesia of Machines 获奖，该文发表于 IEEE Communications Surveys &amp; Tutorials。</summary>
+  </entry>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-acm-mm-2026-transmeme</id>
+    <title>TransMeme 论文被 ACM Multimedia 2026 接收</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-acm-mm-2026-transmeme"/>
+    <published>2026-07-10T00:00:00+08:00</published>
+    <updated>2026-07-10T00:00:00+08:00</updated>
+    <category term="publication" label="学术成果"/>
+    <summary>论文为 TransMeme: A Multi-Agent Framework for Cross-Cultural Meme Transcreation，作者包括 Jingyi Zheng、Yule Liu、Zifan Peng、Tianyi Hu、Yuemeng Zhao、Xinhu Zheng 和 Xinlei He。</summary>
+  </entry>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-iros-2026-uav-swarm-trajectory-prediction</id>
+    <title>无人机集群轨迹预测与控制论文被 IEEE/RSJ IROS 2026 接收</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-iros-2026-uav-swarm-trajectory-prediction"/>
+    <published>2026-06-17T00:00:00+08:00</published>
+    <updated>2026-06-17T00:00:00+08:00</updated>
+    <category term="publication" label="学术成果"/>
+    <summary>论文为 Diffusion-based 4D Trajectory Prediction and Distributed Control for UAV Swarms，作者包括 Tianshun Li、Hongliang Lu、Haoang Li 和 Xinhu Zheng。</summary>
+  </entry>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-wukong-ivfc-2025</id>
+    <title>“悟空号”夺得2025中国智能车未来挑战赛冠军</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-39/zh-CN/news/#news-wukong-ivfc-2025"/>
+    <published>2025-12-14T00:00:00+08:00</published>
+    <updated>2025-12-14T00:00:00+08:00</updated>
+    <category term="award" label="荣誉奖项"/>
+    <summary>由郑心湖、杨柳青和李昊昂共同指导的港科大（广州）跨学科团队“悟空号”以总分第一获得一等奖。</summary>
+  </entry>
+</feed>
