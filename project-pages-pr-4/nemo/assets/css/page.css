@@ -1,0 +1,771 @@
+/* Styles only this page needs. The shared look lives in omega-page.css, which is replaced
+   when the template is refreshed, so put page-specific rules here. */
+
+/* ---------- Hero ---------- */
+.nemo-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+  gap: 64px;
+  align-items: center;
+  padding-block: 56px 64px;
+}
+.nemo-hero h1 {
+  font-size: clamp(88px, 12vw, 172px);
+  letter-spacing: -0.075em;
+  line-height: 0.86;
+  margin-left: -0.04em;
+  margin-bottom: 30px;
+  background: linear-gradient(100deg, var(--brand) 10%, var(--rose) 55%, var(--coral) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* The console: one sentence in, a rehearsed drone inspection out. Fixed dark colours with
+   Nemo's gold for the agent and the page's coral for defects. */
+.nemo-console {
+  margin: 0;
+  background: #161514;
+  color: #f5f4ee;
+  border: 1px solid #34312e;
+  box-shadow:
+    0 60px 100px -60px rgba(60, 40, 36, 0.9),
+    0 0 0 8px color-mix(in srgb, var(--paper) 70%, transparent);
+  position: relative;
+  overflow: hidden;
+}
+.nemo-console-bar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #2c2a27;
+  font: 600 12px/1 var(--heading);
+  letter-spacing: 0.06em;
+  color: rgba(245, 244, 238, 0.75);
+}
+.nemo-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #3a3734;
+}
+.nemo-console-title {
+  margin-left: 8px;
+}
+.nm-steps {
+  display: flex;
+  gap: 4px;
+  list-style: none;
+  margin: 0 0 0 auto;
+  padding: 0;
+}
+.nm-steps li {
+  position: relative;
+  padding: 5px 8px 5px 18px;
+  border-radius: 99px;
+  font: 600 10.5px/1 var(--heading);
+  letter-spacing: 0.06em;
+  color: rgba(245, 244, 238, 0.38);
+  background: rgba(245, 244, 238, 0.04);
+  transition: color 0.3s, background 0.3s;
+}
+.nm-steps li::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  margin-top: -2.5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.nm-steps li.is-done {
+  color: rgba(231, 194, 125, 0.75);
+}
+.nm-steps li.is-now {
+  color: #1c1b1a;
+  background: linear-gradient(135deg, #f0d9a8, #c9a06a);
+}
+.nemo-console-stage {
+  position: relative;
+  background:
+    radial-gradient(80% 60% at 60% 30%, rgba(231, 194, 125, 0.08), transparent 70%),
+    radial-gradient(60% 50% at 90% 100%, rgba(232, 136, 115, 0.12), transparent 70%),
+    linear-gradient(#1d1b19, #141312);
+}
+.nm-scene {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: var(--heading);
+}
+.nm-grid polyline { fill: none; stroke: rgba(245, 244, 238, 0.07); stroke-width: 1; }
+.nm-block .nm-roof { fill: #2a2826; }
+.nm-block .nm-a { fill: #1f1d1b; }
+.nm-block .nm-b { fill: #252321; }
+.nm-block polygon { stroke: rgba(245, 244, 238, 0.06); }
+.nm-block.near polygon { stroke: rgba(245, 244, 238, 0.1); }
+.nm-shadow { fill: rgba(0, 0, 0, 0.35); }
+.nm-face { stroke: none; }
+.nm-roof-main { fill: #4a443e; }
+.nm-roof-box { fill: #57504a; }
+.nm-edge { fill: none; stroke: rgba(245, 244, 238, 0.14); stroke-width: 1; }
+.nm-edge-lit { stroke: rgba(245, 244, 238, 0.32); }
+.nm-win { fill: #1b1917; transition: fill 0.6s; }
+.nm-scene.is-lit .nm-win.is-lit {
+  fill: rgba(236, 196, 128, 0.78);
+  transition-delay: var(--d, 0s);
+  filter: drop-shadow(0 0 1.5px rgba(233, 189, 119, 0.6));
+}
+.nm-cell {
+  fill: rgba(231, 194, 125, 0);
+  transition: fill 0.5s;
+}
+.nm-cell.is-seen {
+  fill: rgba(231, 194, 125, 0.16);
+}
+.nm-route-ghost {
+  fill: none;
+  stroke: rgba(231, 194, 125, 0.45);
+  stroke-width: 1;
+  stroke-linejoin: round;
+}
+.nm-route {
+  fill: none;
+  stroke: #f0d29a;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.nm-beam {
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.nm-beam.is-on {
+  opacity: 1;
+}
+.nm-beam line {
+  stroke: rgba(240, 210, 154, 0.35);
+  stroke-width: 0.8;
+}
+.nm-frame {
+  fill: rgba(240, 210, 154, 0.14);
+  stroke: #f0d29a;
+  stroke-width: 1.2;
+}
+.nm-drone-arms { stroke: #f5f4ee; stroke-width: 1.6; stroke-linecap: round; }
+.nm-rotor { fill: rgba(245, 244, 238, 0.35); stroke: rgba(245, 244, 238, 0.8); stroke-width: 0.6; }
+.nm-scene.is-flying .nm-rotor { animation: nm-spin 0.16s linear infinite; transform-box: fill-box; transform-origin: center; }
+.nm-drone-core { fill: #fff; }
+.nm-defect {
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.nm-defect.is-found {
+  opacity: 1;
+}
+.nm-defect-box { fill: rgba(232, 136, 115, 0.28); stroke: #ff9d86; stroke-width: 1.4; }
+.nm-defect-ring {
+  fill: none;
+  stroke: #ff9d86;
+  stroke-width: 1.2;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.nm-defect.is-found .nm-defect-ring { animation: nm-ping 1.8s ease-out infinite; }
+.nm-defect-leader { fill: none; stroke: rgba(255, 157, 134, 0.7); stroke-width: 1; }
+.nm-tag rect { fill: rgba(22, 21, 20, 0.88); stroke: rgba(255, 157, 134, 0.75); stroke-width: 1; }
+.nm-tag text { fill: #ffd7cc; font-size: 11.5px; font-weight: 600; letter-spacing: 0.02em; }
+.nm-scene > g,
+.nm-scene > polygon,
+.nm-scene > polyline {
+  transition: opacity 0.6s;
+}
+.nm-scene.is-fading .nm-defect,
+.nm-scene.is-fading .nm-cover,
+.nm-scene.is-fading .nm-route,
+.nm-scene.is-fading .nm-route-ghost {
+  opacity: 0;
+}
+
+.nemo-reply {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  width: min(250px, 58%);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px 10px 10px;
+  background: rgba(24, 23, 21, 0.82);
+  border: 1px solid rgba(231, 194, 125, 0.35);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 14px 30px -16px rgba(0, 0, 0, 0.8);
+  font: 500 13px/1.4 var(--body);
+  color: #f5f4ee;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.35s, transform 0.35s;
+}
+.nemo-reply.is-on {
+  opacity: 1;
+  transform: none;
+}
+.nemo-reply p {
+  margin: 2px 0 0;
+}
+.nm-findings {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s, margin 0.5s;
+}
+.nemo-reply.is-done .nm-findings {
+  max-height: 90px;
+  margin-top: 8px;
+}
+.nm-findings li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  border-top: 1px solid rgba(245, 244, 238, 0.08);
+  font-size: 12.5px;
+  color: rgba(245, 244, 238, 0.85);
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity 0.3s, transform 0.3s;
+}
+.nm-findings li.is-on {
+  opacity: 1;
+  transform: none;
+}
+.nm-findings i {
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid #ff9d86;
+}
+.nemo-reply-mark,
+.nemo-composer-mark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  font: 700 13px var(--heading);
+  background: linear-gradient(135deg, #f0d9a8, #c9a06a);
+  color: #1c1b1a;
+}
+.nemo-composer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 14px 14px;
+  padding: 8px 8px 8px 10px;
+  background: rgba(36, 34, 31, 0.9);
+  border: 1px solid rgba(231, 194, 125, 0.28);
+  border-radius: 14px;
+  font: 500 14.5px/1.3 var(--body);
+  color: #f5f4ee;
+  position: relative;
+  margin-top: -58px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 0 0 4px rgba(231, 194, 125, 0.05), 0 18px 36px -18px rgba(0, 0, 0, 0.9);
+}
+.nemo-composer-text {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.nemo-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.05em;
+  margin-left: 2px;
+  vertical-align: -2px;
+  background: #e7c27d;
+  animation: nm-blink 1s steps(1) infinite;
+}
+.nemo-send {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f0d9a8, #c9a06a);
+  transition: transform 0.2s;
+}
+.nemo-send.is-pressed {
+  transform: scale(0.86);
+}
+.nemo-send svg {
+  width: 16px;
+  fill: none;
+  stroke: #1c1b1a;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@keyframes nm-blink { 50% { opacity: 0; } }
+@keyframes nm-spin { 50% { transform: scaleX(0.35); } }
+@keyframes nm-ping {
+  0% { transform: scale(0.7); opacity: 1; }
+  100% { transform: scale(2.1); opacity: 0; }
+}
+
+/* ---------- Introduction ---------- */
+.nemo-lede {
+  max-width: 48ch;
+  margin: 0 0 24px;
+  color: var(--text);
+  font-size: clamp(17px, 1.45vw, 19px);
+  line-height: 1.55;
+}
+.nemo-console figcaption {
+  padding: 12px 16px;
+  color: #e1dcd5;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ---------- Main demonstration ---------- */
+.nemo-demo {
+  background:
+    radial-gradient(70% 60% at 85% 0%, rgba(232, 136, 115, 0.16), transparent 60%),
+    radial-gradient(60% 60% at 0% 100%, rgba(163, 119, 116, 0.18), transparent 60%),
+    #1c1b1a;
+  color: #f5f4ee;
+}
+.nemo-demo h2 {
+  color: #f5f4ee;
+}
+.nemo-demo .section-heading > p {
+  color: rgba(245, 244, 238, 0.7);
+}
+.nemo-video {
+  border-color: #3b3936;
+  background: #000;
+  box-shadow: 0 50px 100px -40px rgba(0, 0, 0, 0.8);
+}
+.nemo-demo .nemo-video figcaption {
+  background: #23211f;
+  color: rgba(245, 244, 238, 0.72);
+}
+.nemo-demo .evidence-tag {
+  background: rgba(245, 244, 238, 0.82);
+  color: #1c1b1a;
+}
+video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+/* ---------- Additional cases ---------- */
+.nemo-cases {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 32px;
+}
+.nemo-case {
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.nemo-case:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 30px 60px -40px rgba(72, 50, 46, 0.45);
+}
+.nemo-case .media-frame {
+  border: 0;
+  margin: 0;
+}
+.nemo-case figcaption {
+  font-size: 14px;
+}
+.nemo-case h3 {
+  margin: 0;
+  padding: 20px 24px;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+/* ---------- Good to know ---------- */
+.nemo-limits {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 80px;
+  align-items: start;
+}
+.nemo-limit-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+.nemo-limit-list li {
+  padding: 20px 0 20px 34px;
+  border-bottom: 1px solid var(--line);
+  color: var(--text);
+  position: relative;
+}
+.nemo-limit-list li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 29px;
+  width: 14px;
+  height: 10px;
+  border: 1.5px solid var(--coral);
+}
+.nemo-limit-list strong {
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+/* ---------- Award in the hero ---------- */
+.nemo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 26px;
+  color: color-mix(in srgb, #c9a06a 82%, var(--ink));
+  text-decoration: none;
+}
+.nemo-laurel {
+  flex: none;
+  width: 25px;
+  height: 50px;
+  fill: currentColor;
+}
+.nemo-laurel-r {
+  transform: scaleX(-1);
+}
+.nemo-badge-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  text-align: center;
+}
+.nemo-badge-kicker {
+  font: 600 11.5px/1.2 var(--heading);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.nemo-badge-name {
+  font: 600 16.5px/1.25 var(--heading);
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  transition: color 0.2s;
+}
+.nemo-badge:hover .nemo-badge-name {
+  color: var(--brand);
+}
+
+/* ---------- Award & news ---------- */
+.nemo-award {
+  background:
+    radial-gradient(60% 50% at 100% 0%, color-mix(in srgb, var(--coral) 10%, transparent), transparent 70%),
+    var(--canvas);
+  border-top: 1px solid var(--line);
+}
+.nemo-award-summary {
+  margin: 8px 0 40px;
+  padding: 28px 32px;
+  border-left: 3px solid var(--coral);
+  background: var(--paper);
+}
+.nemo-award-summary p:first-child {
+  margin: 0 0 10px;
+  font: 500 clamp(21px, 2.1vw, 28px)/1.3 var(--heading);
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.nemo-award-summary p[lang="zh"] {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--brand);
+  text-wrap: pretty;
+}
+.nemo-award-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 44px;
+  border-top: 1px solid var(--line);
+}
+.nemo-award-steps li {
+  position: relative;
+  padding: 22px 22px 0 0;
+  font-size: 14.5px;
+  color: var(--text);
+}
+.nemo-award-steps li::before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--canvas);
+  border: 2px solid var(--brand);
+}
+.nemo-award-steps li:last-child::before {
+  background: var(--coral);
+  border-color: var(--coral);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--coral) 25%, transparent);
+}
+.nemo-award-steps span {
+  display: block;
+  margin-bottom: 6px;
+  font: 600 12px var(--heading);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+/* Centre each award photo after a swipe or a timed slide change. */
+.nemo-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+.nemo-track::-webkit-scrollbar {
+  display: none;
+}
+.nemo-track:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 4px;
+}
+.nemo-photo {
+  margin: 0;
+  flex: 0 0 68%;
+  scroll-snap-align: center;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.nemo-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.nemo-carousel-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+.nemo-carousel-btn {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 17px;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, opacity 0.2s;
+}
+.nemo-carousel-btn:hover:not(:disabled) {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+.nemo-carousel-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.nemo-dots {
+  display: flex;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 0 0;
+}
+.nemo-dots button {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 99px;
+  background: var(--line);
+  cursor: pointer;
+  transition: width 0.3s, background 0.3s;
+}
+.nemo-dots button[aria-current='true'] {
+  width: 26px;
+  background: var(--coral);
+}
+.nemo-carousel-count {
+  font: 600 12.5px var(--heading);
+  letter-spacing: 0.12em;
+  color: var(--text);
+}
+.nemo-photo figcaption {
+  padding: 10px 14px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text);
+  border-top: 1px solid var(--line);
+}
+.nemo-news-title {
+  margin: 56px 0 8px;
+  font-size: 22px;
+}
+.nemo-news {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.nemo-news li {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.nemo-news a {
+  font: 600 17px/1.4 var(--heading);
+  color: var(--ink);
+  text-decoration: none;
+}
+.nemo-news a:hover {
+  color: var(--brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.nemo-news p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: var(--text);
+}
+.nemo-page-note {
+  margin: 28px auto 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  color: var(--text);
+  font-size: 14px;
+}
+
+/* ---------- Narrow screens ---------- */
+@media (max-width: 1000px) {
+  .nemo-award-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 28px;
+  }
+  .nemo-hero,
+  .nemo-limits {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 760px) {
+  .nemo-hero {
+    padding-block: 36px 44px;
+  }
+  .nemo-console {
+    margin-inline: -4px;
+  }
+  .nemo-composer {
+    font-size: 13px;
+  }
+  .nemo-reply {
+    font-size: 12px;
+    width: 62%;
+    left: 10px;
+    top: 10px;
+    padding: 8px 10px 8px 8px;
+  }
+  .nm-steps li {
+    padding: 4px 6px 4px 14px;
+    font-size: 9.5px;
+  }
+  .nm-steps li::before {
+    left: 6px;
+  }
+  .nemo-console-title {
+    display: none;
+  }
+  .nemo-cases {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .nemo-badge-name {
+    font-size: 13.5px;
+  }
+  .nemo-badge-kicker {
+    font-size: 9.5px;
+    letter-spacing: 0.12em;
+  }
+  .nemo-award-summary {
+    padding: 20px 20px 20px 22px;
+  }
+  .nemo-award-steps {
+    grid-template-columns: 1fr;
+    border-top: 0;
+    border-left: 1px solid var(--line);
+    margin-left: 4px;
+  }
+  .nemo-award-steps li {
+    padding: 0 0 0 22px;
+  }
+  .nemo-award-steps li::before {
+    top: 4px;
+    left: -6px;
+  }
+  .nemo-track {
+    gap: 12px;
+  }
+  .nemo-photo {
+    flex-basis: 88%;
+  }
+  .nemo-carousel-count {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nemo-caret,
+  .nm-rotor,
+  .nm-defect-ring {
+    animation: none;
+  }
+  .nemo-case:hover {
+    transform: none;
+  }
+}
+.nm-still *,
+.nm-still *::before {
+  transition: none !important;
+}

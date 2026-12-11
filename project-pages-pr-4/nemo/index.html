@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Leave this as it is: pull-request previews are switched to noindex by the workflow. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Nemo — OMEGA Lab</title>
+    <meta name="description" content="Nemo helps building inspectors plan a drone route in 3D and review suspected facade defects in a photo report. A project of OMEGA Lab, HKUST(GZ)." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OMEGA Lab" />
+    <meta property="og:title" content="Nemo — OMEGA Lab" />
+    <meta property="og:description" content="Nemo helps building inspectors plan a drone route in 3D and review suspected facade defects in a photo report. A project of OMEGA Lab, HKUST(GZ)." />
+    <meta property="og:url" content="https://omega-hkustgz.github.io/projects/nemo/" />
+    <meta property="og:image" content="https://omega-hkustgz.github.io/projects/nemo/assets/media/teaser.jpg" />
+    <meta property="og:image:alt" content="The Nemo inspection interface in the Mirador Mansion demonstration." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/brand/omega-mark.svg" type="image/svg+xml" />
+    <!-- Before the styles: marks scripting on and applies the lab site's light/dark choice. -->
+    <script src="assets/js/omega-head.js?v=1"></script>
+    <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/omega-page.css?v=2" />
+    <link rel="stylesheet" href="assets/css/page.css?v=30" />
+  </head>
+  <body>
+    <p role="note" style="margin:0;padding:10px 16px;background:#484a47;color:#fff;font:600 14px/1.5 system-ui,sans-serif;text-align:center">Draft preview for review. Not the official page, and not yet confirmed by the authors.</p>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header, breadcrumb and footer link back to the lab site with ../../ because the
+         page is served two levels down, at /projects/<slug>/. Keep that depth. -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="/" aria-label="OMEGA Lab home">
+          <img class="omega-glyph" src="assets/brand/omega-mark.svg" alt="" width="48" height="48" />
+          <span class="brand-copy">
+            <span class="brand-name">OMEGA<span class="brand-lab">LAB</span></span>
+            <span class="brand-expansion">
+              <span>Omnimodal Multi-Embodiment</span>
+              <span>Generalist Agents</span>
+            </span>
+          </span>
+        </a>
+        <div class="header-divider" aria-hidden="true"></div>
+        <span class="header-context">HKUST(GZ)</span>
+        <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" /></svg>
+        </button>
+        <nav id="main-nav" class="main-nav" aria-label="OMEGA Lab">
+          <a href="/research/">Research</a>
+          <a href="/publications/">Publications</a>
+          <a href="/projects/">Projects</a>
+          <a href="/people/">People</a>
+          <a href="/hardware/">Platforms</a>
+          <a href="/join/">Join</a>
+        </nav>
+        <!-- The page is in English; this leads to the project on the lab site in Chinese. -->
+        <a class="lang-link" href="/zh-CN/projects/#project-nemo" lang="zh-CN" hreflang="zh-CN" aria-label="OMEGA 课题组项目目录（中文）">中文</a>
+      </div>
+    </header>
+
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <div class="container crumbs-inner">
+        <ol>
+          <li><a href="/">OMEGA Lab</a></li>
+          <li><a href="/projects/">Projects</a></li>
+          <li aria-current="page">Nemo</li>
+        </ol>
+        <a class="crumbs-back" href="/projects/"><span aria-hidden="true">←</span> Back to projects</a>
+      </div>
+    </nav>
+
+    <main id="main">
+      <section class="hero container nemo-hero" id="overview" aria-labelledby="nemo-title">
+        <div class="nemo-hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>BUILDING INSPECTION AGENT</p>
+          <h1 id="nemo-title">Nemo</h1>
+          <p class="nemo-lede">Nemo (formerly FacadeFixer) helps building inspectors plan a drone route in 3D and review photos of suspected facade defects in a draft report.</p>
+          <a class="nemo-badge" href="#award">
+            <svg class="nemo-laurel" viewBox="0 0 28 56" aria-hidden="true"><path d="M20,53 Q-1,32 15,4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><ellipse cx="18.83" cy="46.61" rx="2.1" ry="4.6" transform="rotate(-76.56 18.83 46.61)"/><ellipse cx="13.51" cy="50.85" rx="2.1" ry="4.6" transform="rotate(-0.56 13.51 50.85)"/><ellipse cx="14.44" cy="40.18" rx="1.97" ry="4.32" transform="rotate(-64.5 14.44 40.18)"/><ellipse cx="8.72" cy="43.03" rx="1.97" ry="4.32" transform="rotate(11.5 8.72 43.03)"/><ellipse cx="11.8" cy="33.46" rx="1.85" ry="4.05" transform="rotate(-50.85 11.8 33.46)"/><ellipse cx="5.97" cy="34.79" rx="1.85" ry="4.05" transform="rotate(25.15 5.97 34.79)"/><ellipse cx="10.87" cy="26.34" rx="1.72" ry="3.77" transform="rotate(-36.95 10.87 26.34)"/><ellipse cx="5.3" cy="26.23" rx="1.72" ry="3.77" transform="rotate(39.05 5.3 26.23)"/><ellipse cx="11.69" cy="18.7" rx="1.6" ry="3.5" transform="rotate(-24.3 11.69 18.7)"/><ellipse cx="6.67" cy="17.47" rx="1.6" ry="3.5" transform="rotate(51.7 6.67 17.47)"/><ellipse cx="14.34" cy="10.51" rx="1.47" ry="3.22" transform="rotate(-13.75 14.34 10.51)"/><ellipse cx="10" cy="8.55" rx="1.47" ry="3.22" transform="rotate(62.25 10 8.55)"/><ellipse cx="15.6" cy="2.8" rx="1.9" ry="4" transform="rotate(25 15.6 2.8)"/></svg>
+            <span class="nemo-badge-text"><span class="nemo-badge-kicker">Best Application Scenario Award · 2026</span><span class="nemo-badge-name">Guangxin Cup Super Agent Competition</span></span>
+            <svg class="nemo-laurel nemo-laurel-r" viewBox="0 0 28 56" aria-hidden="true"><path d="M20,53 Q-1,32 15,4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><ellipse cx="18.83" cy="46.61" rx="2.1" ry="4.6" transform="rotate(-76.56 18.83 46.61)"/><ellipse cx="13.51" cy="50.85" rx="2.1" ry="4.6" transform="rotate(-0.56 13.51 50.85)"/><ellipse cx="14.44" cy="40.18" rx="1.97" ry="4.32" transform="rotate(-64.5 14.44 40.18)"/><ellipse cx="8.72" cy="43.03" rx="1.97" ry="4.32" transform="rotate(11.5 8.72 43.03)"/><ellipse cx="11.8" cy="33.46" rx="1.85" ry="4.05" transform="rotate(-50.85 11.8 33.46)"/><ellipse cx="5.97" cy="34.79" rx="1.85" ry="4.05" transform="rotate(25.15 5.97 34.79)"/><ellipse cx="10.87" cy="26.34" rx="1.72" ry="3.77" transform="rotate(-36.95 10.87 26.34)"/><ellipse cx="5.3" cy="26.23" rx="1.72" ry="3.77" transform="rotate(39.05 5.3 26.23)"/><ellipse cx="11.69" cy="18.7" rx="1.6" ry="3.5" transform="rotate(-24.3 11.69 18.7)"/><ellipse cx="6.67" cy="17.47" rx="1.6" ry="3.5" transform="rotate(51.7 6.67 17.47)"/><ellipse cx="14.34" cy="10.51" rx="1.47" ry="3.22" transform="rotate(-13.75 14.34 10.51)"/><ellipse cx="10" cy="8.55" rx="1.47" ry="3.22" transform="rotate(62.25 10 8.55)"/><ellipse cx="15.6" cy="2.8" rx="1.9" ry="4" transform="rotate(25 15.6 2.8)"/></svg>
+          </a>
+          <!-- The Nemo team, as the team wants it shown. -->
+          <ul class="authors">
+            <li>Hui Zhong<sup>1,3,4</sup></li>
+            <li>Shaojie Mo<sup>1,2</sup></li>
+            <li>Yichun Gao<sup>1,2</sup></li>
+            <li>Haotian Wang<sup>1,2</sup></li>
+            <li>Jiajian Huang<sup>1,2</sup></li>
+            <li>Yusong Huang<sup>1,2</sup></li>
+            <li>Luyan Liu<sup>1,2</sup></li>
+            <li>Xinhu Zheng<sup>1,2,*</sup></li>
+          </ul>
+          <ol class="affiliations">
+            <li><sup>1</sup>Intelligent Transportation Thrust, Systems Hub, HKUST(GZ)</li>
+            <li><sup>2</sup>Guangdong Provincial Key Lab of Integrated Communication, Sensing and Computation for Ubiquitous Internet of Things, Guangzhou, China</li>
+            <li><sup>3</sup>The Hong Kong Polytechnic University</li>
+            <li><sup>4</sup>MIT Senseable City Lab</li>
+            <li><sup>*</sup> Advisor and corresponding author</li>
+          </ol>
+          <div class="actions">
+            <a class="button button-light" href="https://arxiv.org/abs/2603.20148">Paper · DefectBench benchmark <span aria-hidden="true">↗</span></a>
+            <a class="button" href="#demos">Watch the demo <span aria-hidden="true">▶</span></a>
+          </div>
+        </div>
+
+        <!-- Talk, and the inspection begins: Nemo's flow from one sentence to a report. The scene
+             is drawn by assets/js/nemo-page.js. -->
+        <figure class="nemo-console" data-evidence="animation">
+          <div class="nemo-console-bar" aria-hidden="true">
+            <span class="nemo-dot"></span><span class="nemo-dot"></span><span class="nemo-dot"></span>
+            <span class="nemo-console-title">nemo</span>
+            <ol class="nm-steps">
+              <li>Understand</li>
+              <li>History</li>
+              <li>Route</li>
+              <li>Rehearse</li>
+              <li>Report</li>
+            </ol>
+          </div>
+          <div class="nemo-console-stage" aria-hidden="true">
+            <svg class="nm-scene" id="nm-scene" viewBox="0 0 480 400" xmlns="http://www.w3.org/2000/svg"></svg>
+            <div class="nemo-reply" id="nemo-reply">
+              <span class="nemo-reply-mark">N</span>
+              <div class="nemo-reply-body">
+                <p id="nemo-reply-text">Rehearsal done. Suspected water seepage marked, report ready.</p>
+                <ul class="nm-findings" id="nm-findings">
+                  <li><i></i>Water seepage</li>
+                  <li><i></i>Water seepage</li>
+                  <li><i></i>Water seepage</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="nemo-composer" aria-hidden="true">
+            <span class="nemo-composer-mark">N</span>
+            <span class="nemo-composer-text"><span id="nemo-typed">Nemo, check Mirador Mansion for water seepage</span><span class="nemo-caret"></span></span>
+            <span class="nemo-send"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" /></svg></span>
+          </div>
+          <figcaption><span class="evidence-tag">Animation</span> The building, route and seepage marks illustrate the inspection workflow.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section nemo-demo" id="demos" aria-labelledby="mirador-title">
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="mirador-title">Checking Mirador Mansion for water seepage</h2>
+            <p>An inspector names the building and asks Nemo to look for seepage. The recording follows that request from a route rehearsal in a 3D model to a draft report with photos for the inspector to review.</p>
+          </div>
+          <figure class="media-frame video-frame nemo-video" data-evidence="simulation">
+            <video aria-label="Mirador Mansion inspection demo" src="assets/media/case-mirador.mp4" poster="assets/media/case-mirador-poster.jpg" width="1280" height="720" controls muted playsinline preload="metadata">
+              <track kind="captions" srclang="en" label="English" src="assets/media/case-mirador.en.vtt" default />
+            </video>
+            <figcaption><span class="evidence-tag">Simulation</span> Nemo screen recording, 28 seconds. The drone follows a virtual route around the building. The final screen shows the inspection report.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section-tint" id="cases" aria-labelledby="cases-title">
+        <div class="container">
+          <h2 id="cases-title">Two more ways to use Nemo</h2>
+          <div class="nemo-cases">
+            <article class="nemo-case">
+              <h3>Build a report from existing photos</h3>
+              <figure class="media-frame video-frame" data-evidence="real-world">
+                <video aria-label="Generate a report from site photos" src="assets/media/case-photos.mp4" poster="assets/media/case-photos-poster.jpg" width="1280" height="720" controls muted playsinline preload="none">
+                  <track kind="captions" srclang="en" label="English" src="assets/media/case-photos.en.vtt" default />
+                </video>
+                <figcaption><span class="evidence-tag">Real-world</span> Screen recording using site photos, 13 seconds. The user selects a folder of photos and opens the resulting report.</figcaption>
+              </figure>
+            </article>
+            <article class="nemo-case">
+              <h3>Rehearse a route between buildings</h3>
+              <figure class="media-frame video-frame" data-evidence="simulation">
+                <video aria-label="Route simulation at Kei Fu Building" src="assets/media/case-qifu.mp4" poster="assets/media/case-qifu-poster.jpg" width="1280" height="720" controls muted playsinline preload="none">
+                  <track kind="captions" srclang="en" label="English" src="assets/media/case-qifu.en.vtt" default />
+                </video>
+                <figcaption><span class="evidence-tag">Simulation</span> Nemo screen recording, 31 seconds. A 3D view shows the proposed drone route through the narrow gap beside Kei Fu Building.</figcaption>
+              </figure>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- The award. Facts from the news reports listed below; photos from the team
+           (sources in README.md). New reports go at the top of .nemo-news. -->
+      <section class="section nemo-award" id="award">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-rule"></span>AWARD &amp; NEWS</p>
+              <h2>Best Application Scenario Award</h2>
+            </div>
+            <p>The team entered the inaugural Guangxin Cup Super Agent Competition in Guangzhou as FacadeFixer (筑安智巡). It reached the final ten and received the award for application scenarios on 1 December 2026.</p>
+          </div>
+
+          <div class="nemo-award-summary">
+            <p>At the competition, the team demonstrated how an inspector can request a seepage check, rehearse a route and review photos in the resulting report.</p>
+            <p lang="zh">团队以“筑安智巡 FacadeFixer”参赛，入选十强并获最具应用场景奖。巡检人员可以输入要检查的楼宇和问题，在三维模型中预演航线，并在报告中查看疑似缺陷及对应照片。</p>
+          </div>
+
+          <ol class="nemo-award-steps">
+            <li><span>Jun 2026</span>The competition opens; more than 300 teams enter.</li>
+            <li><span>22 Sep 2026</span>The top 100 are announced; FacadeFixer is among them.</li>
+            <li><span>28–29 Nov 2026</span>The top-35 round in Guangzhou: live demos in front of the judges.</li>
+            <li><span>1 Dec 2026</span>Awards at the industry matching conference, Guangzhou Knowledge City.</li>
+          </ol>
+
+          <div class="nemo-carousel" id="award-photos" role="group" aria-roledescription="carousel" aria-label="Photos from the competition">
+            <div class="nemo-track" tabindex="0">
+              <figure class="nemo-photo">
+                <img src="assets/media/award-ceremony.jpg" width="1500" height="1000" alt="Award winners on stage under a screen headed 最佳单项奖, with FacadeFixer listed under 最具应用场景." loading="lazy" />
+                <figcaption>The Best Individual Awards on stage, 1 December 2026.</figcaption>
+              </figure>
+              <figure class="nemo-photo">
+                <img src="assets/media/award-team.jpg" width="1500" height="1000" alt="The team holding an HKUST(GZ) flag and the trophy." loading="lazy" />
+                <figcaption>The team with the trophy.</figcaption>
+              </figure>
+              <figure class="nemo-photo">
+                <img src="assets/media/award-pitch.jpg" width="1500" height="1000" alt="Presenting to the judges in the top-10 round." loading="lazy" />
+                <figcaption>Presenting to the judges, top-10 round.</figcaption>
+              </figure>
+              <figure class="nemo-photo">
+                <img src="assets/media/award-demo.jpg" width="1500" height="1000" alt="A team member running Nemo live at the lectern." loading="lazy" />
+                <figcaption>Running Nemo live for the judges.</figcaption>
+              </figure>
+              <figure class="nemo-photo">
+                <img src="assets/media/award-certificates.jpg" width="1500" height="1000" alt="Two team members holding top-100 team certificates." loading="lazy" />
+                <figcaption>Top-100 team certificates, November 2026.</figcaption>
+              </figure>
+            </div>
+            <div class="nemo-carousel-bar">
+              <ol class="nemo-dots" aria-label="Choose a photo"></ol>
+              <span class="nemo-carousel-count" aria-live="off"></span>
+              <button class="nemo-carousel-btn" type="button" data-dir="-1" aria-label="Previous photo"><span aria-hidden="true">←</span></button>
+              <button class="nemo-carousel-btn" type="button" data-dir="1" aria-label="Next photo"><span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+
+          <h3 class="nemo-news-title">In the news</h3>
+          <ul class="nemo-news">
+            <li>
+              <a href="https://www.gdghg.com/xwzx/gxyw/content/post_124599.html" lang="zh">“广新杯”首届超级智能体大赛在穗收官 <span aria-hidden="true">↗</span></a>
+              <p><span lang="zh">广新集团</span> · 3 Dec 2026 · The organiser lists FacadeFixer among the award recipients.</p>
+            </li>
+            <li>
+              <a href="https://mp.weixin.qq.com/s/_s5koL9IU6iTF7HEJ-JFfQ" lang="zh">从赛场突围到产业扎根，“广新杯·首届超级智能体大赛”在穗收官 <span aria-hidden="true">↗</span></a>
+              <p><span lang="zh">广州市发展和改革委员会</span> · 1 Dec 2026 · The final: FacadeFixer wins the Best Application Scenario Award.</p>
+            </li>
+            <li>
+              <a href="https://share.gztv.com/mediashare/#/articleDetail?id=1471241934716928" lang="zh">超级智能体大赛举行 展示科技新实力 <span aria-hidden="true">↗</span></a>
+              <p><span lang="zh">广州台 · 花城+</span> · 29 Nov 2026 · TV report on the top-35 round.</p>
+            </li>
+            <li>
+              <a href="https://mp.weixin.qq.com/s/3b-L5UPaHlXCgbRgclDs0A" lang="zh">百强就位！广州首届超级智能体大赛百强名单正式发布 <span aria-hidden="true">↗</span></a>
+              <p><span lang="zh">广州市发展和改革委员会</span> · 22 Sep 2026 · The top-100 list is announced.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-tint" id="citation">
+        <div class="container">
+          <h2>Related research</h2>
+          <p>DefectBench evaluates how multimodal models interpret building defects. The authors withdrew the earlier FacadeFixer preprint (arXiv:2603.20143) on 4 May 2026 after identifying a methodological error. <a href="https://arxiv.org/abs/2603.20143">Read the withdrawal notice</a>.</p>
+          <div class="bibtex">
+            <button class="copy" type="button" data-copy="#bibtex">Copy</button>
+            <pre id="bibtex" tabindex="0"><code>@misc{zhong2026largemultimodalmodelsinspect,
+  title={Can Large Multimodal Models Inspect Buildings? A Hierarchical Benchmark for Structural Pathology Reasoning},
+  author={Hui Zhong and Yichun Gao and Luyan Liu and Hai Yang and Wang Wang and Haowei Zhang and Xinhu Zheng},
+  year={2026},
+  eprint={2603.20148},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2603.20148},
+}
+
+@misc{zhong2026synergisticperceptiongenerativerecomposition,
+  title={Synergistic Perception and Generative Recomposition: A Multi-Agent Orchestration for Expert-Level Building Inspection},
+  author={Hui Zhong and Yichun Gao and Luyan Liu and Xusen Guo and Zhaonian Kuang and Qiming Zhang and Xinhu Zheng},
+  year={2026},
+  eprint={2603.20143},
+  note={Withdrawn by the authors on 4 May 2026 due to a methodological error},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2603.20143},
+}
+
+@inproceedings{li2025skyvln,
+  title={SkyVLN: Vision-and-Language Navigation and NMPC Control for UAVs in Urban Environments},
+  author={Tianshun Li and Tianyi Huai and Zhen Li and Yichun Gao and Haoang Li and Xinhu Zheng},
+  booktitle={2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  year={2025},
+  url={https://arxiv.org/abs/2507.06564},
+}
+
+@misc{wang2026unitunifiedgeometrylearning,
+  title={UniT: Unified Geometry Learning with Group Causal Transformer},
+  author={Haotian Wang and Yusong Huang and Zhaonian Kuang and Hongliang Lu and Xinhu Zheng and Meng Yang and Gang Hua},
+  year={2026},
+  eprint={2605.21131},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2605.21131},
+}</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <p class="nemo-page-note container">Nemo prepares draft findings. A qualified building inspector makes the final assessment.</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="wordmark small" href="/">
+          <img class="omega-glyph" src="assets/brand/omega-mark.svg" alt="" width="36" height="36" />
+          <span>OMEGA<span class="brand-lab">LAB</span></span>
+        </a>
+        <p>Nemo is a project of OMEGA Lab at HKUST(GZ).</p>
+        <a class="text-link" href="/projects/">More projects <span aria-hidden="true">→</span></a>
+      </div>
+    </footer>
+
+    <script src="assets/js/omega-page.js?v=2" defer></script>
+    <script src="assets/js/nemo-page.js?v=16" defer></script>
+  </body>
+</html>
