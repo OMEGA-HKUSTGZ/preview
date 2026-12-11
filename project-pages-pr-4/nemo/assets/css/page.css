@@ -691,6 +691,9 @@ video {
 }
 
 @media (max-width: 760px) {
+  video::cue {
+    font-size: max(14px, 0.875rem);
+  }
   .nemo-hero {
     padding-block: 36px 44px;
   }
