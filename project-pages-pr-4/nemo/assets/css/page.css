@@ -772,3 +772,23 @@ video {
 .nm-still *::before {
   transition: none !important;
 }
+.nemo-page-note p + p {
+  margin-top: 8px;
+}
+.nemo-credits {
+  color: var(--muted, #7a716b);
+  font-size: 13px;
+}
+.nemo-demo-note {
+  margin-top: 10px;
+  color: var(--muted, #7a716b);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.nemo-demo .nemo-demo-note {
+  color: rgba(245, 244, 238, 0.62);
+}
+.nemo-case .nemo-demo-note {
+  margin: 0;
+  padding: 4px 12px 16px;
+}
