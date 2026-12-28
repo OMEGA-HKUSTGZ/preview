@@ -1,0 +1,36 @@
+/* Styles only this page needs. The shared look lives in omega-page.css, which is replaced
+   when the template is refreshed, so put page-specific rules here. */
+
+/* Table I: the paper's method is not best in every column, so inside the highlighted row
+   only the best cells stay bold and in the brand colour. */
+.data-table tr.is-ours > td:not(.best) {
+  font-weight: 400;
+}
+.data-table tr.is-ours > td.best {
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.project-intro {
+  max-width: 74ch;
+  font-size: clamp(17px, 2vw, 20px);
+  line-height: 1.6;
+  margin: 24px 0 30px;
+}
+#papers .eyebrow,
+#method .media-frame {
+  margin-top: 36px;
+}
+
+.journal-findings {
+  max-width: 76ch;
+  padding-inline-start: clamp(16px, 3vw, 32px);
+  border-inline-start: 3px solid var(--brand);
+  margin-block: 28px 44px;
+}
+.journal-findings p {
+  margin-block: 12px;
+}
+#citation .eyebrow {
+  margin-block: 32px 12px;
+}

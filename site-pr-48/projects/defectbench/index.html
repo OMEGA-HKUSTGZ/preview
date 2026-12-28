@@ -58,13 +58,13 @@
           <li><a href="../../research/#scene-understanding">Multimodal Perception</a></li>
           <li aria-current="page">DefectBench</li>
         </ol>
-        <a class="crumbs-back" href="../../research/#scene-understanding"><span aria-hidden="true">←</span> Back to research</a>
+        <a class="crumbs-back" href="../../projects/#project-defectbench"><span aria-hidden="true">←</span> Back to projects</a>
       </div>
     </nav>
 
     <main id="main">
       <section class="hero container">
-        <p class="eyebrow"><span class="eyebrow-rule"></span>MULTIMODAL PERCEPTION · 2026</p>
+        <p class="eyebrow"><span class="eyebrow-rule"></span>MULTIMODAL PERCEPTION · arXiv 2026</p>
         <h1>DefectBench</h1>
         <p class="subtitle">Can Large Multimodal Models Inspect Buildings? A Hierarchical Benchmark for Structural Pathology Reasoning</p>
 
@@ -89,6 +89,7 @@
         <div class="actions">
           <a class="button" href="https://arxiv.org/abs/2603.20148">Paper <span aria-hidden="true">↗</span></a>
           <a class="button button-light" href="https://github.com/Whitneyyyyy/DefectBench">Code <span aria-hidden="true">↗</span></a>
+          <a class="button button-light" href="https://github.com/Whitneyyyyy/DefectBench/tree/main/data_sample">50-image sample <span aria-hidden="true">↗</span></a>
           <a class="button button-light" href="#citation">BibTeX</a>
         </div>
       </section>
@@ -457,7 +458,7 @@
             <img src="assets/media/generative-instability.webp" width="2400" height="1337" loading="lazy" alt="Raw outputs of five image-editing models (Gemini-3-pro-edit, Wan2.6-image, Doubao-seedream-4.5, FLUX-2-pro-edit and Qwen-image-edit-plus) for one photograph of a wall with two cracks and a patch of missing material, next to the ground truth. For each model the figure shows the photograph with its mask overlaid, the generated crack mask and the generated material-loss mask. The masks are mostly white on black, but several still contain box outlines and text labels, one contains a checkerboard patch, one keeps faint wall texture, and the shapes differ clearly between models." />
             <figcaption>Generated masks for one image with cracks and material loss: some outputs keep box outlines and text labels, a checkerboard patch or residual wall texture instead of a clean binary mask. <span class="figure-source">Fig. 2 of the paper.</span></figcaption>
           </figure>
-          <p class="availability">The <a href="https://github.com/Whitneyyyyy/DefectBench">code repository</a> holds the evaluation scripts for the three levels, the annotation toolkit, the preprocessing scripts and a 50-image sample of the dataset with labels and masks. It is released for academic research use.</p>
+          <p class="availability">The benchmark contains 1,488 images. The public <a href="https://github.com/Whitneyyyyy/DefectBench">repository</a> includes a 50-image sample with labels and masks, evaluation scripts for all three levels, preprocessing scripts and the annotation toolkit. The <a href="https://github.com/Whitneyyyyy/DefectBench/blob/main/DATASET.md">dataset guide</a> explains the labels, prompts and evaluation metrics. The authors provide these materials for academic research only.</p>
         </div>
       </section>
 
