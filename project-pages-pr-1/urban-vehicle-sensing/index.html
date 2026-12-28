@@ -6,14 +6,14 @@
     <!-- Leave this as it is: pull-request previews are switched to noindex by the workflow. -->
     <meta name="robots" content="noindex, nofollow" />
     <title>Vehicle-Based Urban Sensing — OMEGA Lab</title>
-    <meta name="description" content="An entropy-based strategy for choosing which sensor-equipped vehicles a city uses for urban sensing, with weights built from street-view imagery and traffic congestion data and a validation on air quality data from 320 taxis in Guangzhou. A project of OMEGA Lab, HKUST(GZ)." />
+    <meta name="description" content="How street views, points of interest, road networks and traffic congestion help select vehicles for urban sensing. OMEGA Lab, HKUST(GZ)." />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="OMEGA Lab" />
     <meta property="og:title" content="Vehicle-Based Urban Sensing — OMEGA Lab" />
-    <meta property="og:description" content="An entropy-based strategy for choosing which sensor-equipped vehicles a city uses for urban sensing, with weights built from street-view imagery and traffic congestion data and a validation on air quality data from 320 taxis in Guangzhou. A project of OMEGA Lab, HKUST(GZ)." />
+    <meta property="og:description" content="How street views, points of interest, road networks and traffic congestion help select vehicles for urban sensing. OMEGA Lab, HKUST(GZ)." />
     <meta property="og:url" content="https://omega-hkustgz.github.io/projects/urban-vehicle-sensing/" />
     <meta property="og:image" content="https://omega-hkustgz.github.io/projects/urban-vehicle-sensing/assets/media/social.jpg" />
-    <meta property="og:image:alt" content="Street-view images in four directions are segmented into scene features to build spatial weights, and traffic flow encodings give temporal weights, combined into normalised spatiotemporal sensing weights" />
+    <meta property="og:image:alt" content="Fleet selection framework combining sensing utility, spatial and temporal weights, and a budget constraint" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/brand/omega-mark.svg" type="image/svg+xml" />
     <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -64,9 +64,45 @@
 
     <main id="main">
       <section class="hero container">
-        <p class="eyebrow"><span class="eyebrow-rule"></span>URBAN SENSING · ITSC 2025</p>
+        <p class="eyebrow"><span class="eyebrow-rule"></span>URBAN SENSING · TRC 2026 · ITSC 2025</p>
         <h1 class="title-long">Vehicle-Based Urban Sensing</h1>
-        <p class="subtitle">Enhancing Urban Sensing Utility with Sensor-enabled Vehicles and Easily Accessible Data</p>
+        <p class="project-intro">This study presents an adaptive utility quantification method and a context-aware entropy-based vehicle selection algorithm that integrate multi-source publicly available datasets, including street-view imagery, points-of-interest (POIs), road network features, and traffic congestion indices, to account for various contextual spatial and temporal patterns, ensuring its application flexibility.</p>
+
+        <div class="actions">
+          <a class="button" href="https://doi.org/10.1016/j.trc.2026.105584">Paper · TRC 2026 <span aria-hidden="true">↗</span></a>
+          <a class="button button-light" href="https://doi.org/10.1109/ITSC60802.2025.11423491">Paper · ITSC 2025 <span aria-hidden="true">↗</span></a>
+          <a class="button button-light" href="https://arxiv.org/abs/2512.07124">ITSC preprint <span aria-hidden="true">↗</span></a>
+          <a class="button button-light" href="#citation">BibTeX</a>
+        </div>
+      </section>
+
+      <section class="container" aria-label="Overview figure">
+        <figure class="media-frame">
+          <img src="assets/media/fleet-framework.webp" width="2604" height="1444" alt="Taxi trajectories measure coverage. Street views, points of interest and road topology supply spatial weights, while traffic data supply temporal weights. The fleet selection algorithm weighs each vehicle’s additional sensing utility against its cost." />
+          <figcaption>How vehicle trajectories and urban data guide fleet selection under a fixed budget.</figcaption>
+        </figure>
+        <nav class="chapters" aria-label="On this page">
+          <a href="#papers">Papers</a>
+          <a href="#overview">Overview</a>
+          <a href="#method">Method</a>
+          <a href="#results">Results</a>
+          <a href="#citation">Citation</a>
+        </nav>
+      </section>
+
+      <section class="section container" id="papers">
+        <h2>Publications</h2>
+        <p class="eyebrow"><span class="eyebrow-rule"></span>Transportation Research Part C · 2026</p>
+        <h3 class="subtitle">Vehicle fleet optimization for opportunistic urban sensing: A context-aware entropy-based approach</h3>
+        <ul class="authors">
+          <li>Hui Zhong</li>
+          <li>Qing-Long Lu</li>
+          <li>Zhixu Long</li>
+          <li>Yonghong Liu</li>
+          <li>Xinhu Zheng</li>
+        </ul>
+        <p class="eyebrow"><span class="eyebrow-rule"></span>IEEE ITSC · 2025</p>
+        <h3 class="subtitle">Enhancing Urban Sensing Utility with Sensor-enabled Vehicles and Easily Accessible Data</h3>
 
         <ul class="authors">
           <li>Hui Zhong<sup>1,2</sup></li>
@@ -82,36 +118,13 @@
           <li>Corresponding author: Xinhu Zheng</li>
         </ol>
 
-        <div class="actions">
-          <a class="button" href="https://arxiv.org/abs/2512.07124">Paper <span aria-hidden="true">↗</span></a>
-          <a class="button button-light" href="https://doi.org/10.1109/ITSC60802.2025.11423491">IEEE Xplore <span aria-hidden="true">↗</span></a>
-          <a class="button button-light" href="#citation">BibTeX</a>
-        </div>
-      </section>
-
-      <section class="container" aria-label="Overview figure">
-        <figure class="media-frame">
-          <img src="assets/media/weights-framework.webp" width="2400" height="1200" alt="Flow diagram in two parts. Spatial weights: street-view images sampled in four directions (0°, 90°, 180°, 270°) go through feature extraction into colour-coded segmentation maps, giving feature ratios such as road 39.45%, vegetation 29.44%, sky 12.40%, building 11.26% and terrain 3.91%. Temporal weights: traffic flow encodings. Both feed a multimodal alignment step, followed by correlation analysis, normalization and a sum-to-one constraint." />
-          <figcaption>
-            How the adaptive spatiotemporal sensing weights are built. Street-view images are
-            parsed into scene features with Mask2Former for the spatial side, traffic flow
-            encodings give the temporal side, and correlation analysis and normalization turn
-            them into weights.
-            <span class="figure-source">Fig. 1 of the paper.</span>
-          </figcaption>
-        </figure>
-        <nav class="chapters" aria-label="On this page">
-          <a href="#overview">Overview</a>
-          <a href="#method">Method</a>
-          <a href="#results">Results</a>
-          <a href="#citation">Citation</a>
-        </nav>
+        <p>The methods, figures and results below describe the ITSC 2025 paper.</p>
       </section>
 
       <section class="section container" id="overview">
         <div class="section-heading">
           <div>
-            <p class="eyebrow"><span class="eyebrow-rule"></span>OVERVIEW</p>
+            <p class="eyebrow"><span class="eyebrow-rule"></span>ITSC 2025 · OVERVIEW</p>
             <h2>Which vehicles should a city use as its sensors?</h2>
           </div>
           <p>
@@ -149,7 +162,7 @@
         <div class="container">
           <div class="section-heading">
             <div>
-              <p class="eyebrow"><span class="eyebrow-rule"></span>METHOD</p>
+              <p class="eyebrow"><span class="eyebrow-rule"></span>ITSC 2025 · METHOD</p>
               <h2>Quantify sensing utility, estimate the weights, select the fleet</h2>
             </div>
             <p>
@@ -179,13 +192,23 @@
               <p>OptiFleet tends to favor vehicles that revisit already well-covered areas, especially dense urban centers. Improved OptiFleet scores each candidate by a Shannon entropy computed on its visit probabilities after they are scaled by the weights and down-weighted where the fleet already covers, and adds the vehicle with the highest effective entropy per unit cost.</p>
             </li>
           </ul>
+          <figure class="media-frame">
+            <img src="assets/media/weights-framework.webp" width="2400" height="1200" alt="Flow diagram in two parts. Spatial weights: street-view images sampled in four directions (0°, 90°, 180°, 270°) go through feature extraction into colour-coded segmentation maps, giving feature ratios such as road 39.45%, vegetation 29.44%, sky 12.40%, building 11.26% and terrain 3.91%. Temporal weights: traffic flow encodings. Both feed a multimodal alignment step, followed by correlation analysis, normalization and a sum-to-one constraint." />
+            <figcaption>
+              How the adaptive spatiotemporal sensing weights are built. Street-view images are
+              parsed into scene features with Mask2Former for the spatial side, traffic flow
+              encodings give the temporal side, and correlation analysis and normalization turn
+              them into weights.
+              <span class="figure-source">ITSC 2025, Fig. 1.</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
       <section class="section container" id="results">
         <div class="section-heading">
           <div>
-            <p class="eyebrow"><span class="eyebrow-rule"></span>RESULTS</p>
+            <p class="eyebrow"><span class="eyebrow-rule"></span>ITSC 2025 · RESULTS</p>
             <h2>Two months of air quality data from 320 taxis in Guangzhou</h2>
           </div>
           <p>
@@ -307,7 +330,19 @@
         <p class="eyebrow"><span class="eyebrow-rule"></span>CITATION</p>
         <div class="bibtex">
           <button class="copy" type="button" data-copy="#bibtex">Copy</button>
-          <pre id="bibtex"><code>@inproceedings{zhong2025enhancing,
+          <pre id="bibtex"><code>@article{zhong2026vehicle,
+  title={Vehicle fleet optimization for opportunistic urban sensing:
+         A context-aware entropy-based approach},
+  author={Hui Zhong and Qing-Long Lu and Zhixu Long and Yonghong Liu and
+          Xinhu Zheng},
+  journal={Transportation Research Part C: Emerging Technologies},
+  volume={186},
+  pages={105584},
+  year={2026},
+  doi={10.1016/j.trc.2026.105584},
+}
+
+@inproceedings{zhong2025enhancing,
   title={Enhancing Urban Sensing Utility with Sensor-enabled Vehicles
          and Easily Accessible Data},
   author={Hui Zhong and Qing-Long Lu and Qiming Zhang and Hongliang Lu and

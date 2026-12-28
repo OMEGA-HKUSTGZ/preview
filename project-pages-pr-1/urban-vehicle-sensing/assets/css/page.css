@@ -10,3 +10,14 @@
   font-weight: 700;
   color: var(--brand);
 }
+
+.project-intro {
+  max-width: 74ch;
+  font-size: clamp(17px, 2vw, 20px);
+  line-height: 1.6;
+  margin: 24px 0 30px;
+}
+#papers .eyebrow,
+#method .media-frame {
+  margin-top: 36px;
+}
