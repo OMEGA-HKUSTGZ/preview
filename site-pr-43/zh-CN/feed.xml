@@ -5,8 +5,17 @@
   <subtitle>OMEGA 课题组的研究进展、最新动态与媒体报道。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://omega-hkustgz.github.io/preview/site-pr-43/zh-CN/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="zh-CN" href="https://omega-hkustgz.github.io/preview/site-pr-43/zh-CN/news/"/>
-  <updated>2026-11-18T00:00:00+08:00</updated>
+  <updated>2026-12-01T00:00:00+08:00</updated>
   <author><name>OMEGA 课题组</name></author>
+  <entry>
+    <id>https://omega-hkustgz.github.io/preview/site-pr-43/zh-CN/news/#news-nemo-guangxin-cup-2026</id>
+    <title>Nemo 入选“广新杯”全国十强，获最佳单项奖（最具应用场景）</title>
+    <link rel="alternate" type="text/html" href="https://omega-hkustgz.github.io/preview/site-pr-43/zh-CN/news/#news-nemo-guangxin-cup-2026"/>
+    <published>2026-12-01T00:00:00+08:00</published>
+    <updated>2026-12-01T00:00:00+08:00</updated>
+    <category term="award" label="荣誉奖项"/>
+    <summary>香港科技大学（广州）OMEGA 课题组以“筑安智巡 FacadeFixer”参加首届“广新杯”超级智能体大赛，与来自内地和香港的 300 余支队伍同场竞技。现场演示中，巡检人员在三维模型中预演无人机航线，结合外墙照片复核疑似渗水点，并生成巡检报告初稿。</summary>
+  </entry>
   <entry>
     <id>https://omega-hkustgz.github.io/preview/site-pr-43/zh-CN/news/#news-unit-code-release</id>
     <title>UniT 代码与模型权重发布</title>
