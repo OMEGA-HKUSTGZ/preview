@@ -21,3 +21,16 @@
 #method .media-frame {
   margin-top: 36px;
 }
+
+.journal-findings {
+  max-width: 76ch;
+  padding-inline-start: clamp(16px, 3vw, 32px);
+  border-inline-start: 3px solid var(--brand);
+  margin-block: 28px 44px;
+}
+.journal-findings p {
+  margin-block: 12px;
+}
+#citation .eyebrow {
+  margin-block: 32px 12px;
+}
